@@ -10,8 +10,8 @@
 		"requiredTech": "Gunpowder",
 		"upgradesTo": "Rifleman",
 		"obsoleteTech": "Rifling",
-		"promotions": ["[Fromation I] ability"],
-		"uniques": ["[+50]% Strength <vs [Mounted] units>"],
+		"promotions": ["[Formation I] ability"],
+		"uniques": ["[+15]% Strength <when adjacent to a [Melee] unit>"],
 		"attackSound": "shot"
 	},
 		{
