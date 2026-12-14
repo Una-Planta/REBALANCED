@@ -22,7 +22,7 @@
 		"favoredReligion": "Christianity",
 		"uniqueName": "Seven Cities of Gold",
 		"uniques": ["[+100 Gold] for discovering a Natural Wonder (bonus enhanced to [+350 Gold] if first to discover it)",
-			"[+1 Gold] from every [luxury resource]",
+			"[+1 Gold] from every [luxury] resource",
     "[+100]% Yield from every [Natural Wonder]"],
 		"cities": ["Madrid","Barcelona","Seville","Cordoba","Toledo","Santiago","Salamanca","Murcia","Valencia","Zaragoza","Pamplona",
 			"Vitoria","Santander","Oviedo","Jaen","Logroño","Valladolid","Palma","Teruel","Almeria","Leon","Zamora","Mida",
