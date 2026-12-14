@@ -1,7 +1,7 @@
 [
 	{
 		"name": "Casa de la Moneda",
-		"replaces": "National Trasury",
+		"replaces": "National Treasury",
 		"uniqueTo": "Spain",
 		"cost": 125,
 		"gold": 8,
