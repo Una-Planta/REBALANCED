@@ -28,7 +28,7 @@
 		"requiredTech": "Gunpowder",
 		"upgradesTo": "Rifleman",
 		"obsoleteTech": "Rifling",
-		"promotions": ["[Tercio] ability"]],
+		"promotions": ["[Tercio] ability"],
 		"uniques": ["[+15]% Strength <when adjacent to a [Melee] unit>"],
 		"attackSound": "shot"
 	},
