@@ -1,6 +1,6 @@
 [
 	{
-		"name": "Casa de la Moneda",
+		"name": "Real Casa de la Moneda y Timbre",
 		"replaces": "National Treasury",
 		"uniqueTo": "Spain",
 		"cost": 150,
@@ -8,7 +8,8 @@
 		"culture": 1,
 		"isNationalWonder": true,
 		"uniques": ["Only available <if [Market] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [25] per owned city",
-		"[+3 Gold] from every [Natural Wonder]"],
+		"[+3 Gold] from every [Natural Wonder]",
+		"[+1 Culture, +1 Faith] from every [Gold Ore]", "[+1 Gold] from every [mine]"],
 		"requiredTech": "Guilds",
 	},
 ]
