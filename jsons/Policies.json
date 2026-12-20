@@ -33,7 +33,7 @@
             {
                 "name": "Entrepreneurship",
                 "uniques": [
-                    "[M3 Gold] from every [Customs house]",
+                    "[+3 Gold] from every [Customs house]",
                     "Free [Great Merchant] appears"
                 ],
                 "requires": ["Mercenary Army"],
