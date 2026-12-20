@@ -9,7 +9,7 @@
 		"isNationalWonder": true,
 		"uniques": ["Only available <if [Market] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [25] per owned city",
 		"[+3 Gold] from every [Natural Wonder]",
-		"[+1 Culture, +1 Faith] from every [Gold Ore]", "[+1 Gold] from every [mine]"],
+		"[+1 Gold] from every [Gold Ore]", "[+1 Gold] from every [Mine]"],
 		"requiredTech": "Guilds",
 	},
 ]
